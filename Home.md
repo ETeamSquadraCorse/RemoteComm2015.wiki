@@ -17,6 +17,13 @@ This section describes which are the specifications that drove the implementatio
 
 This section describes how the infrastructure is implemented.
 
+### Hardware
+
+The car will be equipped with an UDOO Quad board, running a Linux Operating System.
+This board is powerful enough to satisfy all the system requirements and is flexible enough to follow a wide range of short and long-term requirement changes.
+
+The fixed end-point will also use a Linux Operating System.
+
 ### Voice
 
 ### Data
