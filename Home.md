@@ -10,6 +10,13 @@ This section describes which are the specifications that drove the implementatio
 
 ### Voice
 
+The vocal data exchange between car and base station uses a push-to-talk. In such a way, the channel is used in half-duplex.
+
+The voice bandwidth chosen is the same as the telephones (4 kHz), then, the resulting sampling time for avoiding aliasing is 8 kHz.
+Each sample lies on 8 bit.
+Due to the language redundancy, an error handler could be useful, but is not strictly required.
+
+The voice bandwidth will be smaller than 64 kb/s.
 
 ### Data
 
