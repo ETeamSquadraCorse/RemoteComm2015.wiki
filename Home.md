@@ -13,6 +13,19 @@ This section describes which are the specifications that drove the implementatio
 
 ### Data
 
+The vehicle generates data at a frequency of 50 Hz.
+Each datum is represented on 16 bit.
+The number of different car sensed values are less than 50.
+
+An extra byte may be used as data identifier (a more flexible and robust solution than using just the data ordering).
+Some redundancy data is required for error checking and maybe correction.
+
+The maximum data bandwidth required is smaller than 100 kb/s.
+
+The data is also stored in the car, so it is possible to reduce the data sampling frequency and to concentrate to only the most relevant information.
+
+It is then possible to reduce the required throughput to less than 1 kb/s.
+
 ## Implementation
 
 This section describes how the infrastructure is implemented.
