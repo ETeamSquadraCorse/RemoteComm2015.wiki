@@ -34,6 +34,30 @@ This section describes how to create executables from sources and how to link al
 
 ### Requirements
 
+Linux Operating System.
+
+* `make` tool;
+* `g++` tool;
+* `alsa` tools;
+
 ### Setup
 
+From now on, all the folders and files paths will be written relatively to the absolute local repository path.
+
+Inside the _CAR_ folder, run
+
+`make`
+
+This will generate all the required binary files.
+
 ### Execute
+
+For simplicity and flexibility, all the binary files are executed by shell scripts.
+
+In the _CAR_ folder, first execute and leave open the Multiplexer.sh tool:
+
+`./Multiplexer.sh | ./Sender.sh`
+
+Then, for generating voice data to be passed to the multiplexer, run
+
+`./MSampler.sh | ./MFilter.out > FIFOVoice`
